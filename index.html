@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>images and backgrounds</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <h1>Backgrounds and Images</h1>
+
+    <div class="hero hero-gradient">
+        <h2>Hero with a CSS gradient background</h2>
+        <p>No image file needed -- this background is pure css</p>
+    </div>
+
+    <div class="hero hero--image">
+        <div class="hero-overlay">
+            <h2>Hero with and image + dark overlay</h2>
+            <p>Text stays readable because of a semi-transparent
+                 dark layer the image and the text</p>
+        </div>
+    </div>
+
+    <h2>Object-fits comparism</h2>
+    <div class="row">
+        <figure class="image-demo">
+            <img src="./media/watch.jpg" alt="A placeholder square image stretched to feed a wide box"
+             class="fit-fill"/>
+             <figcaption>Object-fit: fill(stretches, can distort)</figcaption>
+        </figure>
+        <figure class="image-demo">
+            <img
+             src="./media/watch.jpg" alt="A placeholdr square image, cropped to feel a wide box"
+              class="fit-fill"/>
+              <figcaption>Object-fit: cover(crops, no distortion)</figcaption>
+             
+        </figure>
+    </div>
+</body>
+</html>
